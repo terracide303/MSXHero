@@ -1,6 +1,6 @@
 ## icepi.lpf — Lattice ECP5 constraints for MSXnano on the IcePi Zero (45F) + icepi_carrier
 ## Pin SITEs taken from the TESTED NanoMig IcePi port (nanomig.lpf) and remapped to
-## MSXnano top.v port names. Step 2 of PORT_PLAN.md.
+## MSXnano top.v port names. Port step 2.
 ##
 ## STATUS: STARTER / INCOMPLETE. Verified board resources are mapped below; items marked
 ## TODO still need pins (companion SPI to the RP2350, UART, WS2812, m0s, led[5]).

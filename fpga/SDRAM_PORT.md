@@ -1,6 +1,6 @@
 # SDRAM port: 32-bit → 16-bit (memory_ctrl / src/memory.v)
 
-Step 4 of PORT_PLAN.md. The whole change is contained to `src/memory.v` (`memory_ctrl`,
+Port step 4. The whole change is contained to `src/memory.v` (`memory_ctrl`,
 463 lines). The MSX core talks to it through an 8-bit CPU + VRAM contract; only the physical
 SDRAM layer is 32-bit. IcePi Zero XL SDRAM is 16-bit → narrow the physical layer, keep the contract.
 

@@ -50,4 +50,4 @@ files the script includes/excludes (it drops the Gowin `clk_108p`, `gowin_clkdiv
 - `clk_54m` (Z80) timing routes ~24–36 vs 53.85 MHz — multicycle CPU, likely fine on HW (`README.md`).
 - On-hardware bring-up not started — procedure in `BRINGUP.md`. Next prep: HDMI test-pattern + on-HW SDRAM memtest harnesses.
 
-See `PORT_PLAN.md` (roadmap), `SDRAM_PORT.md` (memory), `BRINGUP.md` (hardware), `docs/abc9_issue.md`.
+See `SDRAM_PORT.md` (memory), `BRINGUP.md` (hardware), `docs/abc9_issue.md`.

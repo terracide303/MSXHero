@@ -10,7 +10,7 @@
 // NOTE: this chains a PLL off the already-divided 27 MHz. It works, but for lowest jitter the
 // cleaner long-term option is one top-level ecp5pll from the 50 MHz osc producing 108/54/27/135
 // directly (VCO 540 MHz: /5=108, /10=54, /20=27, /4=135) and feeding 135 into the VDP, replacing
-// CLK_108P + both Gowin_CLKDIV dividers + this. See PORT_PLAN.md Step 3.
+// CLK_108P + both Gowin_CLKDIV dividers + this. See port step 3.
 
 module CLK_135 (
     output wire clkout,   // 135 MHz

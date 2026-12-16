@@ -93,7 +93,7 @@ same RTL fits a Tang Nano 20K under Gowin's proprietary tools. Ranked levers, wi
 MSX feature: (1) DONE 2026-08-19 — abc9 enabled after fixing the `inout` ports; measured
 34362 -> 32481 LUTs (-5.5%, below the ~10–20% once estimated); (2) de-dup the dual HDMI encoder — `v9958_top.v` instantiates two full
 `hdmi` encoders (NTSC VIC=2 + PAL VIC=17) and muxes one out (~5–9%). Ruled out by the data: RAM/flatten
-duplication (BRAM is sane, zero distributed LUT-RAM). Target 1+2 ≈ 75% → ~60%. Details in `PORT_PLAN.md`.
+duplication (BRAM is sane, zero distributed LUT-RAM). Target 1+2 ≈ 75% → ~60%.
 
 > "Written" is the easy part; the build-and-bring-up phase is where most of the remaining effort is.
 
@@ -138,7 +138,7 @@ behind `` `ifdef ECP5`` and lives in `fpga/src/lattice/`, so the original Gowin 
 Target hardware is the MiSTle project's board: an IcePi Zero XL (ECP5-45F) on the icepi_carrier with the
 RP2350 FPGA Companion — the same board and companion NanoMig runs on. Because that carrier is shared,
 aligning this port to the same board-abstraction layout NanoMig uses (instead of the current inline
-`` `ifdef ECP5``) is a planned post-Beta-1 refactor; see `PORT_PLAN.md`.
+`` `ifdef ECP5``) is a planned post-Beta-1 refactor.
 
 Done — the core builds, fits, and boots in sim:
 - The whole core synthesizes, fits, and packs to a bitstream on the open-source flow
@@ -175,13 +175,13 @@ Remaining — on-hardware bring-up (no FPGA glue left):
 - SDRAM phase tuning — the 16-bit `memory.v` memtest passes in sim (both ports) and in the standalone
  harness; the only board-specific step is tuning the read-capture clock phase. See `fpga/SDRAM_PORT.md`.
 - LUT reduction (optional, no HW needed) — abc9 DONE (-5.5%); de-dup the dual HDMI encoder remains; see above.
-- OPL4 / MoonSound and other extras — see the "future features" table above and `PORT_PLAN.md`.
+- OPL4 / MoonSound and other extras — see the "future features" table above.
 
 ## Building
 
 Open-source flow: `cd fpga && ./build_ecp5.sh` (needs the OSS CAD Suite). Details: `fpga/BUILD_ECP5.md`.
 Bring-up harnesses: `bash bringup/build_hdmi_test.sh` and `bash bringup/build_sdram_test.sh` (standalone
-video / memory test bitstreams). Roadmap: `PORT_PLAN.md`. SDRAM plan: `fpga/SDRAM_PORT.md`. Bring-up: `fpga/BRINGUP.md`.
+video / memory test bitstreams). SDRAM plan: `fpga/SDRAM_PORT.md`. Bring-up: `fpga/BRINGUP.md`.
 
 ## References & credits
 
